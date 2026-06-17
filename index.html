@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Akssel Games</title>
+</head>
+<body>
+
+<h1>Bienvenue sur Akssel Games</h1>
+
+<input type="password" id="code" placeholder="Code d'entrée">
+<button onclick="verifier()">Entrer</button>
+
+<div id="jeux" style="display:none;">
+<h2>Mes Jeux</h2>
+
+<a href="https://ff.garena.com">Free Fire</a><br>
+<a href="https://www.minecraft.net">Minecraft</a><br>
+<a href="https://www.rockstargames.com/gta-v">GTA V</a><br>
+<a href="https://www.roblox.com">Roblox</a>
+
+</div>
+
+<script>
+function verifier() {
+if(document.getElementById("code").value=="1234"){
+document.getElementById("jeux").style.display="block";
+}else{
+alert("Code incorrect");
+}
+}
+</script>
+
+</body>
+</html>
